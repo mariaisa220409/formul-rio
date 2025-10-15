@@ -1,0 +1,113 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Lora", sans-serif;
+    
+}
+
+body {
+    background-color:  #caa2da;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Lora", sans-serif;
+
+}
+
+body {
+    background-color: #caa2da;
+    color: #ffffff;
+    line-height: 1.6;
+    padding: 20px;
+
+}
+
+#page {
+    max-width: 1200px;
+    margin: 0 auto;
+    background: rgba(129, 80, 129, 0.815);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(44, 42, 42, 0.781);
+
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: white;
+
+}
+
+fieldset {
+    padding: 10px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+
+}
+
+header {
+    background:  #caa2da;
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px;
+    margin-bottom: 20px;
+
+}
+
+.informacoes-pessoais div {
+    margin-bottom: 20px;
+
+}
+
+.informacoes-pessoais input {
+    margin-top: 5px;
+    display: block;
+    padding: 7px;
+    border-radius: 10px;
+    border: none;
+
+}
+
+select {
+    margin-top: 5px;
+    display: block;
+    padding: 7px;
+    border-radius: 10px;
+    border: none;
+}
+
+
+& > div :nth-of-type(5){
+    flex-direction: column;
+    border-radius: 20px;
+    
+}
+
+button{
+    background: #8e2589;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+button:hover{
+    background: #be13ce;
+}
+
+@media(max-width: 760px) {
+    body{
+        padding-inline: 1rem;
+    };
+    
+}
+
